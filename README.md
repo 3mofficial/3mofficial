@@ -12,8 +12,10 @@
 | --- | --- |
 | [资金费率机器学习研究框架](https://github.com/3mofficial/funding-rate-ml-research) | 因果特征、防未来数据泄漏、扩展窗口验证、可解释机器学习基线 |
 | [数字资产行情数据管线](https://github.com/3mofficial/crypto-market-data-pipeline) | 公共接口采集、确定性分页、字段标准化、数据质量闸门、ClickHouse 表设计 |
+| [BTC 方向预测研究框架](https://github.com/3mofficial/btc-direction-research) | 波动率自适应三分类、Purged Walk-Forward、样本外分类评估 |
+| [横截面多因子组合实验室](https://github.com/3mofficial/cross-sectional-factor-lab) | 截面去极值与标准化、因子合成、组合换手、交易成本与回撤 |
 
-两个公开项目均为可复现的脱敏作品集版本，只使用公共或合成数据，不包含密钥、账户连接、实盘下单、私有基础设施、私有数据或生产参数。
+公开项目均为可复现的脱敏作品集版本，只使用公共或合成数据，不包含密钥、账户连接、实盘下单、私有基础设施、私有数据或生产参数。
 
 ## 技术关注
 
