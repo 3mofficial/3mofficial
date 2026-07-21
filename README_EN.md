@@ -13,6 +13,7 @@ Python, ClickHouse, Kafka, and analytical data pipelines.
 
 | Project | Focus |
 | --- | --- |
+| [All-Weather Quant Research Platform](https://github.com/3mofficial/all-weather-research-platform) | White-box multi-asset diversification, synthetic macro regimes, data-quality gates, causal walk-forward evaluation, and cost accounting |
 | [Funding Rate ML Research](https://github.com/3mofficial/funding-rate-ml-research) | Causal features, leakage controls, expanding-window validation, interpretable ML baseline |
 | [Crypto Market Data Pipeline](https://github.com/3mofficial/crypto-market-data-pipeline) | Public REST ingestion, deterministic pagination, schema normalisation, data-quality gates, ClickHouse design |
 | [BTC Direction Research](https://github.com/3mofficial/btc-direction-research) | Volatility-aware three-class labels, purged walk-forward validation, out-of-sample classification |

@@ -10,6 +10,7 @@
 
 | 项目 | 展示重点 |
 | --- | --- |
+| [全天候量化研究平台](https://github.com/3mofficial/all-weather-research-platform) | 白盒多资产风险分散、合成宏观状态、数据质量闸门、因果 Walk-Forward 与成本核算 |
 | [资金费率机器学习研究框架](https://github.com/3mofficial/funding-rate-ml-research) | 因果特征、防未来数据泄漏、扩展窗口验证、可解释机器学习基线 |
 | [数字资产行情数据管线](https://github.com/3mofficial/crypto-market-data-pipeline) | 公共接口采集、确定性分页、字段标准化、数据质量闸门、ClickHouse 表设计 |
 | [BTC 方向预测研究框架](https://github.com/3mofficial/btc-direction-research) | 波动率自适应三分类、Purged Walk-Forward、样本外分类评估 |
