@@ -1,4 +1,4 @@
-# Sam Yan
+# Quant Research & Data Engineering Portfolio
 
 [中文](README.md) | **English**
 

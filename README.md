@@ -1,4 +1,4 @@
-# 严之原（Sam Yan）
+# 量化研究与数据工程作品集
 
 **中文** | [English](README_EN.md)
 
