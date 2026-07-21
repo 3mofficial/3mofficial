@@ -1,25 +1,22 @@
-# Sam Yan
+# 严之原（Sam Yan）
 
-**Quantitative Strategy Research · Data Engineering · Reproducible Research**
+**中文** | [English](README_EN.md)
 
-I build white-box quantitative research workflows with explicit data
-contracts, time-ordered validation, and fail-closed quality checks. My
-background combines market research with production data engineering across
-Python, ClickHouse, Kafka, and analytical data pipelines.
+**量化策略研究 · 数据工程 · 可复现研究**
 
-## Featured projects
+我关注白盒、可解释、可复现的量化研究流程：明确数据契约与信息可得时点，使用严格的时间序列验证，并通过失败关闭的数据质量检查阻止错误结果进入下游。技术实践覆盖 Python、ClickHouse、Kafka 和分析型数据管线。
 
-| Project | Focus |
+## 代表项目
+
+| 项目 | 展示重点 |
 | --- | --- |
-| [Funding Rate ML Research](https://github.com/3mofficial/funding-rate-ml-research) | Causal features, leakage controls, expanding-window validation, interpretable ML baseline |
-| [Crypto Market Data Pipeline](https://github.com/3mofficial/crypto-market-data-pipeline) | Public REST ingestion, deterministic pagination, schema normalisation, data-quality gates, ClickHouse design |
+| [资金费率机器学习研究框架](https://github.com/3mofficial/funding-rate-ml-research) | 因果特征、防未来数据泄漏、扩展窗口验证、可解释机器学习基线 |
+| [数字资产行情数据管线](https://github.com/3mofficial/crypto-market-data-pipeline) | 公共接口采集、确定性分页、字段标准化、数据质量闸门、ClickHouse 表设计 |
 
-Both repositories are reproducible portfolio editions. They use public or
-synthetic data and intentionally exclude credentials, account connectivity,
-live-order code, private infrastructure, proprietary data, and production
-parameters.
+两个公开项目均为可复现的脱敏作品集版本，只使用公共或合成数据，不包含密钥、账户连接、实盘下单、私有基础设施、私有数据或生产参数。
 
----
+## 技术关注
 
-量化策略研究与数据工程实践，关注可复现、可解释、无未来数据泄漏的研究流程。
-公开仓库均为脱敏展示版，不包含账户、密钥、实盘执行、私有数据或生产参数。
+- 量化研究：因子构造、时间序列验证、防数据泄漏、回测边界
+- 数据工程：行情采集、数据质量、ClickHouse、批流数据处理
+- 工程治理：显式契约、自动化测试、失败关闭、可审查交付
